@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.env
+.streamlit/secrets.toml
+*.pth
+*.pt
+*.ckpt
+*.pkl
+*.joblib
+*.npz
+data/
+models/
+checkpoints/
